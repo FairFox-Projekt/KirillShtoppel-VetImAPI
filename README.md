@@ -79,18 +79,19 @@ dotnet test
 
 ## Эндпоинты
 
-Метод | URL | Описание | Коды |
-GET | /api/owners | список владельцев | 200 |
-GET | /api/owners/{id} | владелец | 200, 404 |
-POST | /api/owners | создать | 201 (+Location), 400 |
-PUT | /api/owners/{id} | изменить | 200, 400, 404 |
-DELETE | /api/owners/{id} | удалить | 204, 404, 409 |
-GET | /api/animals?ownerId= | список животных (фильтр по владельцу) | 200 |
-GET/POST/PUT/DELETE | /api/animals[/{id}] | как у владельцев | 200, 201, 204, 400, 404 |
-GET/POST/PUT/DELETE | /api/vaccines[/{id}] | вакцины, удаление - 409, если есть прививки | 200, 201, 204, 400, 404, 409 |
-GET | /api/vaccinations?animalId= | список прививок (фильтр по животному) | 200 |
-GET | /api/vaccinations/overdue | просроченные прививки | 200 |
-GET/POST/PUT/DELETE | /api/vaccinations[/{id}] | прививки | 200, 201, 204, 400, 404 |
+| Метод | URL | Описание | Коды |
+|---|---|---|---|
+| GET | `/api/owners` | список владельцев | 200 |
+| GET | `/api/owners/{id}` | владелец | 200, 404 |
+| POST | `/api/owners` | создать | 201 (+Location), 400 |
+| PUT | `/api/owners/{id}` | изменить | 200, 400, 404 |
+| DELETE | `/api/owners/{id}` | удалить | 204, 404, 409 |
+| GET | `/api/animals?ownerId=` | список животных (фильтр по владельцу) | 200 |
+| GET/POST/PUT/DELETE | `/api/animals[/{id}]` | как у владельцев | 200, 201, 204, 400, 404 |
+| GET/POST/PUT/DELETE | `/api/vaccines[/{id}]` | вакцины, удаление - 409, если есть прививки | 200, 201, 204, 400, 404, 409 |
+| GET | `/api/vaccinations?animalId=` | список прививок (фильтр по животному) | 200 |
+| GET | `/api/vaccinations/overdue` | просроченные прививки | 200 |
+| GET/POST/PUT/DELETE | `/api/vaccinations[/{id}]` | прививки | 200, 201, 204, 400, 404 |
 
 Ошибки возвращаются в формате ProblemDetails (`application/problem+json`).
 
