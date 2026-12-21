@@ -40,12 +40,12 @@ Middleware/GlobalExceptionHandler - единый формат ошибок (Prob
 Owner 1 --- * Animal 1 --- * Vaccination * --- 1 Vaccine
 (у одного владельца много животных, у одного животного может быть много вакцинаций, у одной вакцинации может быть учтена только одна вакцина)
 
-Таблица | Поля 
-
-Owner | Id, FullName (ФИО или организация), Phone, Address 
-Animal | Id, Species, Breed, Name, BirthDate, Sex, OwnerId 
-Vaccine | Id, Name, Disease, TargetSpecies, ValidityDays 
-Vaccination | Id, AnimalId, VaccineId, VaccinationDate, NextVaccinationDate, Note 
+| Таблица | Поля |
+|---|---|
+| Owner | Id, FullName (ФИО или организация), Phone, Address |
+| Animal | Id, Species, Breed, Name, BirthDate, Sex, OwnerId |
+| Vaccine | Id, Name, Disease, TargetSpecies, ValidityDays |
+| Vaccination | Id, AnimalId, VaccineId, VaccinationDate, NextVaccinationDate, Note |
 
 Удаление: владельца с животными и вакцину с прививками удалить нельзя (409), при удалении животного удаляются его прививки.
 
