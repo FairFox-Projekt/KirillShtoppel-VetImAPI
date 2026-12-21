@@ -1,0 +1,20 @@
+## Сборка
+bin/
+obj/
+*.user
+*.suo
+
+## Среды программирования
+.vs/
+.vscode/
+.idea/
+
+## Секреты, локальные настройки
+appsettings.Local.json
+appsettings.*.local.json
+.env
+secrets.json
+
+## Результаты тестирований
+TestResults/
+*.log
